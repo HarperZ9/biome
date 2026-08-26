@@ -7,6 +7,8 @@ class Test {
     ) {}
 
     declare private readonly test?: string;
+    protected declare readonly test3?: string;
+    public declare readonly test4?: string;
     readonly test2!: string;
 
     display2(): void { console.log(this.name); }
